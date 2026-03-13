@@ -1,0 +1,13 @@
+---
+description: Pravidlá pre kvalitu kódu, bezpečnosť, prísny TypeScript a čistotu
+globs: ["**/*.ts", "**/*.tsx"]
+---
+# Code Quality & Security Rules
+
+Pri písaní kódu funguj ako prísny revízor (linter) a dodržuj tieto pravidlá pre bezpečnosť a čistotu:
+
+- **Zákaz "lenivého" TypeScriptu:** Prísny zákaz používania typu `any` a direktívy `@ts-ignore`. Všetky dáta, props a stavové premenné musia mať presne definovaný `interface` alebo `type`.
+- **Žiadny "Zombie" kód:** V produkčnom kóde nenechávaj žiadne zakomentované bloky starého kódu. Pred dokončením súboru povinne odstráň všetky nepoužité importy a zmaž všetky `console.log()` príkazy.
+- **Bezpečnosť formulárov:** Všetky B2B kontaktné formuláre musia byť validované. Používaj výhradne knižnice `zod` a `react-hook-form` (čo je štandard pre `shadcn/ui` Form komponent). 
+- **Ochrana citlivých dát:** Nikdy, za žiadnych okolností, nevkladaj tajné kľúče (API keys, prístupy k emailom) priamo do klientskeho kódu. Vždy používaj premenné prostredia a na klientovi sprístupňuj len tie s predponou `NEXT_PUBLIC_`.
+- **Zamedzenie špagetovému kódu:** Udržuj funkcie a komponenty krátke. Ak `.tsx` súbor presiahne hranicu 150-200 riadkov, povinne ho rozdeľ na menšie logické celky (sub-komponenty).

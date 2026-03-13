@@ -1,0 +1,13 @@
+---
+description: Štruktúra komponentov, DRY princíp a chunking kódu
+globs: ["**/*.tsx", "**/*.ts"]
+---
+# Component Structure & DRY Rules
+
+Pri písaní komponentov musíš striktne dodržiavať pravidlá modularity a "DRY" (Don't Repeat Yourself):
+
+- **Zákaz opakovania:** Nikdy nepíš ten istý vizuálny blok (napríklad kartu referencie, tlačidlo, vstupný formulár) viackrát od nuly.
+- **Tvorba UI zložiek:** Ak zistíš, že sa nejaký blok opakuje aspoň dvakrát, okamžite vytvor jeho univerzálnu verziu a umiestni ju do zložky `/components/ui/` (alebo stiahni príslušný komponent zo `shadcn/ui`).
+- **Opakované sekcie:** Väčšie, často používané layoutové bloky (Hlavička, Pätička, Banner výzvy k akcii) ulož do `/components/layout/`.
+- **Zamedzenie gigantickým súborom:** Ak `.tsx` súbor presiahne približne 150 riadkov čistého vizuálneho kódu (bez importov a logiky), rozdeľ ho na menšie zmysluplné sub-komponenty a tie importuj do pôvodného súboru.
+- **Single Responsibility Principle:** Každý komponent by mal robiť ideálne iba jednu vec a mal by byť čo najhlúpejší (prijímať dáta cez `props` namiesto toho, aby si ich sám sťahoval).

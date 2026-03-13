@@ -1,0 +1,15 @@
+---
+description: Pravidlá pre Next.js Server a Client komponenty, použitie "use client"
+globs: ["**/*.tsx", "**/*.ts"]
+---
+# Server vs. Client Components Rules
+
+Pri vytváraní komponentov v Next.js (App Router) musíš prísne dodržiavať architektúru vykresľovania:
+
+- **Server Components ako štandard:** Predvolene tvor všetky komponenty ako Server Components (bez akejkoľvek direktívy na začiatku). Je to kľúčové pre SEO a rýchlosť B2B webu.
+- **Kedy použiť "use client":** Direktívu `"use client"` umiestni na úplný vrch súboru (riadok 1) **iba vtedy**, ak komponent obsahuje:
+  - Interaktivitu (napr. `onClick`, `onChange`).
+  - React hooky závislé od stavu alebo cyklu (napr. `useState`, `useEffect`, `useRef`).
+  - Prístup k prehliadačovým API (napr. `window`, `document`, `localStorage`).
+- **Minimalizácia Client Components:** Ak interaktivitu vyžaduje len malé tlačidlo v obrovskej sekcii, nesprav z celej sekcie Client Component. Vytvor samostatný malý klientsky komponent (napr. `<InteractiveButton />`) a ten vlož do serverovej sekcie.
+- **Zákaz importu serverových do klientskych:** Nikdy neimportuj Server Component priamo do Client Componentu. Namiesto toho ho odovzdaj ako `children` prop.

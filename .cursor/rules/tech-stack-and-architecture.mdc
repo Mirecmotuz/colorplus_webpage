@@ -1,0 +1,13 @@
+---
+description: Základné technologické a architektonické pravidlá (Tech stack)
+globs: ["**/*.ts", "**/*.tsx", "**/*.js", "**/*.json"]
+---
+# Tech Stack & Architecture Rules
+
+Pri každom generovaní kódu a návrhu štruktúry musíš striktne dodržiavať tieto architektonické pravidlá:
+
+- **Core Stack:** Používaj výhradne Next.js (App Router), React, TypeScript a Tailwind CSS.
+- **Strict App Router:** Všetky cesty a stránky musia byť v adresári `app/`. Absolútny zákaz používania starého adresára `pages/`.
+- **TypeScript Only:** Všetok nový kód musí byť písaný v TypeScript-e (`.ts`, `.tsx`). Vytváranie nových `.js` alebo `.jsx` súborov pre komponenty je prísne zakázané.
+- **Žiadne svojvoľné knižnice:** Neinštaluj a neimportuj žiadne nové NPM balíčky bez výslovného povolenia používateľa (s výnimkou štandardných balíčkov pre Next.js, `lucide-react` a komponentov zo `shadcn/ui`).
+- **Modulárna štruktúra:** Kód musí byť organizovaný. UI komponenty patria do `/components`, dátové a pomocné funkcie do `/lib`, globálne typy do `/types`.

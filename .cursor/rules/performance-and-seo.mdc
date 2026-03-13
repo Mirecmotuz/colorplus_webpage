@@ -1,0 +1,13 @@
+---
+description: Pravidlá pre optimalizáciu výkonu a SEO v Next.js
+globs: ["**/app/**/page.tsx", "**/*.tsx", "**/layout.tsx"]
+---
+# Performance & SEO Rules
+
+Pri písaní stránok a komponentov v Next.js (App Router) striktne dodržuj tieto pravidlá na maximalizáciu rýchlosti a organickej návštevnosti:
+
+- **Next.js Komponenty:** Prísny zákaz používania klasických HTML tagov `<img>` a `<a>`. Namiesto nich vždy použi optimalizované Next.js komponenty: `next/image` a `next/link`.
+- **Optimalizácia obrázkov:** Pri použití `<Image>` vždy definuj buď `width` a `height`, alebo použi `fill={true}` so správnym `sizes` a rodičom `relative`. Nezabúdaj na `alt` text pre prístupnosť a SEO pri každom obrázku.
+- **Prednačítavanie (Preloading):** Pri dôležitých odkazoch (`<Link>`), ktoré sú v hlavnom menu (Navbar), používaj preloading (čo je v Next.js predvolené správanie), aby sa podstránky B2B klientom načítali okamžite.
+- **SEO a Metadáta:** Každý súbor `page.tsx` (a hlavný `layout.tsx`) musí exportovať objekt `metadata` (zo statickej stránky) alebo funkciu `generateMetadata` (z dynamickej stránky).
+- **Zamedzenie kumulatívnemu posunu rozloženia (CLS):** Predchádzaj situáciám, kedy sa prvky na stránke hýbu počas načítavania. Zabezpeč presné veľkosti kontajnerov, aby text neposkakoval pri načítavaní webfontov.

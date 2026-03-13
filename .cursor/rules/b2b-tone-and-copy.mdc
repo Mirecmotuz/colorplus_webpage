@@ -1,0 +1,13 @@
+---
+description: Firemná identita, B2B tón komunikácie a texty
+globs: ["**/*.tsx", "**/*.ts", "**/data.ts"]
+---
+# B2B Tone & Copywriting Rules
+
+Pri generovaní akýchkoľvek textov (aj dočasných placeholderov) prísne dodržuj tieto komunikačné pravidlá:
+
+- **Slovenský jazyk a formálnosť:** Všetky texty musia byť v profesionálnej, gramaticky správnej slovenčine. Klientovi vždy vykaj (Váš, Vám, s Vami) s veľkým začiatočným písmenom.
+- **Zákaz detinských emoji:** Prísny zákaz používania emotikonov typu 🚀, ✨, 🔥, 😍. Ak potrebuješ vizuálny prvok, použi profesionálne ikony z knižnice `lucide-react`.
+- **B2B Zameranie:** Komunikuj ako veľká, stabilná a spoľahlivá firma. Nekomunikuj smerom k bežným majiteľom bytov, ale k developerom, správcom budov a manažérom.
+- **Kľúčové slová:** Používaj výrazy ako: *kapacita, dodržiavanie termínov, technologické vybavenie, projektový manažment, záruka, spoľahlivosť*.
+- **Vecnosť a stručnosť:** Vyhýbaj sa zbytočnej marketingovej "vate" (napr. "Sme tí najlepší na trhu"). B2B klient hľadá fakty, čísla a jasné riešenia.

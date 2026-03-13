@@ -1,0 +1,13 @@
+---
+description: Pravidlá pre stavy načítavania (loading) a ošetrenie chýb (error handling) v Next.js
+globs: ["**/loading.tsx", "**/error.tsx", "**/*.tsx"]
+---
+# Error & Loading States Rules
+
+Pri asynchrónnych operáciách a načítavaní dát striktne dodržuj tieto pravidlá pre dokonalý užívateľský zážitok (UX):
+
+- **Loading stavy (loading.tsx):** Pre každú podstránku alebo sekciu, ktorá naťahuje dáta, vytvor súbor `loading.tsx`. 
+- **Skeletové načítavanie (Skeleton):** Namiesto obyčajných točiacich sa koliesok (spinners) používaj moderné UI skelety (odporúča sa komponent `<Skeleton />` zo `shadcn/ui`), ktoré verne kopírujú rozloženie budúcich dát (napríklad prázdne šedé karty referencií).
+- **Chybové stavy (error.tsx):** Vždy vytvor súbor `error.tsx` pre zachytenie chýb (musí obsahovať `"use client"`).
+- **Profesionálne chybové hlášky:** Prísny zákaz používať hlášky typu "Oops, niečo sa pokazilo". Namiesto toho použi formálny B2B tón: *"Nepodarilo sa načítať dáta projektu. Prosím, skúste stránku obnoviť alebo nás kontaktujte priamo."*
+- **Tlačidlo na obnovu:** Chybový stav musí vždy obsahovať tlačidlo na opätovné načítanie (`reset()`).

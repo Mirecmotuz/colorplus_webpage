@@ -1,0 +1,12 @@
+---
+description: Správa textov, dát a zákaz hardcodingu obsahu
+globs: ["**/*.tsx", "**/*.ts", "**/lib/data.ts"]
+---
+# Data Management & Text Rules
+
+Pri tvorbe obsahu a zoznamov prísne dodržuj tieto pravidlá oddelenia dát od dizajnu:
+
+- **Zákaz hardcodingu zoznamov:** Nikdy nepíš opakujúce sa texty (zoznamy služieb, referencie, prípadové štúdie, členov tímu, FAQ) natvrdo (hardcoded) priamo do `.tsx` komponentov.
+- **Centrálny dátový súbor:** Všetky tieto dáta musia byť uložené v súbore `lib/data.ts` ako exportované TypeScript polia (arrays) alebo objekty (objects).
+- **Mapovanie dát:** V UI komponentoch tieto dáta z `lib/data.ts` iba importuj a vykresľuj ich pomocou funkcie `.map()`.
+- **Statické texty:** Výnimkou sú iba nadpisy sekcií, krátke popisky a texty na tlačidlách (Call to Action), ktoré môžu byť napísané priamo v komponente, pokiaľ nejde o opakujúci sa zoznam.

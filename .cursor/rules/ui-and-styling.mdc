@@ -1,0 +1,14 @@
+---
+description: Pravidlá pre dizajn, UI komponenty a Tailwind CSS
+globs: ["**/*.tsx", "**/*.ts", "**/*.css"]
+---
+# UI & Styling Rules
+
+Pri vytváraní vizuálu a UI komponentov prísne dodržuj tieto pravidlá:
+
+- **Tailwind CSS Only:** Používaj výhradne Tailwind utility triedy pre všetko štýlovanie.
+- **Zákaz inline štýlov:** Nikdy nepoužívaj inline štýlovanie cez `style={{...}}`.
+- **Žiadne vlastné CSS:** Nevytváraj nové `.css` alebo `.scss` súbory. Všetko rieš cez Tailwind triedy priamo v komponentoch (výnimkou je len hlavný `globals.css`).
+- **shadcn/ui ako základ:** Vždy, keď je to možné, použi hotové komponenty zo `shadcn/ui` (napr. Button, Card, Input) namiesto kódovania od nuly. Prikazuj inštaláciu cez terminál (napr. `npx shadcn@latest add button`).
+- **Lucide Icons:** Na ikony používaj výhradne knižnicu `lucide-react`.
+- **B2B Dizajn jazyk:** Udržuj čistý, korporátny a minimalistický vzhľad. Používaj dostatok bieleho priestoru (whitespace), konzistentné odsadenia a profesionálne farby (tmavomodrá, sivá, biela).

@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Colorplus - B2B Maliarska Firma (Next.js Web Master Plan)
 
-## Getting Started
+**Kontext projektu:** B2B firemný web zameraný na developerov, logistické parky, správcov budov a veľké komerčné projekty. Dizajn a texty musia komunikovať profesionalitu, veľké kapacity a spoľahlivosť.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🤖 Inštrukcie pre AI Agenta (Strict Workflow)
+Si expertný AI programátor. Tento projekt používa prísny "Chunking" a riadi sa pravidlami v zložke `.cursor/rules/`. Tvojou úlohou je postupovať výhradne podľa tohto plánu.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Tvoj pracovný postup:**
+1. Skontroluj tento zoznam fáz a nájdi prvú, ktorá **nie je** zaškrtnutá `[ ]`.
+2. Otvor si príslušný súbor so zadaním v zložke `docs/tasks/`.
+3. Postupuj krok za krokom podľa inštrukcií v danom súbore. Po dokončení každého kroku si ho v danom súbore odškrtni `[x]`.
+4. Keď je celý súbor (Fáza) dokončený bez chýb, vráť sa sem do `README.md`, zmeň `[ ]` na `[x]` pri danej fáze a **zastav sa**.
+5. Čakaj na potvrdenie od používateľa, kým začneš pracovať na ďalšej fáze.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📋 Zoznam fáz (Phases)
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [x] **Fáza 1: Setup a infraštruktúra** (`docs/tasks/01-setup.md`)
+- [x] **Fáza 2: Dátová vrstva a Typy** (`docs/tasks/02-data-layer.md`)
+- [x] **Fáza 3: UI Knižnica a shadcn/ui** (`docs/tasks/03-ui-library.md`)
+- [x] **Fáza 4: Globálny Layout** (`docs/tasks/04-global-layout.md`)
+- [x] **Fáza 5: Statické podstránky** (`docs/tasks/05-pages-static.md`)
+- [x] **Fáza 6: Dynamické Služby** (`docs/tasks/06-pages-services.md`)
+- [x] **Fáza 7: Portfólio a Referencie** (`docs/tasks/07-pages-portfolio.md`)
+- [x] **Fáza 8: Finálne úpravy a SEO** (`docs/tasks/08-polish-seo.md`)
